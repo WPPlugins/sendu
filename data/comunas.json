@@ -1,0 +1,179 @@
+[
+[1, "Arica"], [2, "Camarones"], [3, "General Lagos"], [4, "Putre"], [5, "Alto Hospicio"], 
+[6, "Iquique"], [7, "Camiña"], [8, "Colchane"], [9, "Huara"], [10, "Pica"], 
+[11, "Pozo Almonte"], [12, "Antofagasta"], [13, "Mejillones"], [14, "Sierra Gorda"], [15, "Taltal"], 
+[16, "Calama"], [17, "Ollague"], [18, "San Pedro de Atacama"], [19, "María Elena"], [20, "Tocopilla"], 
+
+[21, "Chañaral"], [22, "Diego de Almagro"], [23, "Caldera"], [24, "Copiapó"], [25, "Tierra Amarilla"], 
+[26, "Alto del Carmen"], [27, "Freirina"], [28, "Huasco"], [29, "Vallenar"], [30, "Canela"], 
+[31, "Illapel"], [32, "Los Vilos"], [33, "Salamanca"], [34, "Andacollo"], [35, "Coquimbo"], 
+[36, "La Higuera"], [37, "La Serena"], [38, "Paihuano"], [39, "Vicuña"], [40, "Combarbalá"], 
+
+[41, "Monte Patria"], [42, "Ovalle"], [43, "Punitaqui"], [44, "Río Hurtado"], [45, "Isla de Pascua"], 
+[46, "Calle Larga"], [47, "Los Andes"], [48, "Rinconada"], [49, "San Esteban"], [50, "La Ligua"], 
+[51, "Papudo"], [52, "Petorca"], [53, "Zapallar"], [54, "Hijuelas"], [55, "La Calera"], 
+[56, "La Cruz"], [57, "Limache"], [58, "Nogales"], [59, "Olmué"], [60, "Quillota"], 
+
+[61, "Algarrobo"], [62, "Cartagena"], [63, "El Quisco"], [64, "El Tabo"], [65, "San Antonio"], 
+[66, "Santo Domingo"], [67, "Catemu"], [68, "Llaillay"], [69, "Panquehue"], [70, "Putaendo"], 
+[71, "San Felipe"], [72, "Santa María"], [73, "Casablanca"], [74, "Concón"], [75, "Juan Fernández"], 
+[76, "Puchuncaví"], [77, "Quilpué"], [78, "Quintero"], [79, "Valparaíso"], [80, "Villa Alemana"], 
+
+[81, "Viña del Mar"], [82, "Colina"], [83, "Lampa"], [84, "Tiltil"], [85, "Pirque"], 
+[86, "Puente Alto"], [87, "San José de Maipo"], [88, "Buin"], [89, "Calera de Tango"], [90, "Paine"], 
+[91, "San Bernardo"], [92, "Alhué"], [93, "Curacaví"], [94, "María Pinto"], [95, "Melipilla"], 
+[96, "San Pedro (RM)"], [97, "Cerrillos"], [98, "Cerro Navia"], [99, "Conchalí"], [100, "El Bosque"], 
+
+[101, "Estación Central"], [102, "Huechuraba"], [103, "Independencia"], [104, "La Cisterna"], [105, "La Granja"], 
+[106, "La Florida (RM)"], [107, "La Pintana"], [108, "La Reina"], [109, "Las Condes"], [110, "Lo Barnechea"], 
+[111, "Lo Espejo"], [112, "Lo Prado"], [113, "Macul"], [114, "Maipú"], [115, "Ñuñoa"], 
+[116, "Pedro Aguirre Cerda"], [117, "Peñalolén"], [118, "Providencia"], [119, "Pudahuel"], [120, "Quilicura"], 
+
+[121, "Quinta Normal"], [122, "Recoleta"], [123, "Renca"], [124, "San Miguel"], [125, "San Joaquín"], 
+[126, "San Ramón"], [127, "Santiago"], [128, "Vitacura"], [129, "El Monte"], [130, "Isla de Maipo"], 
+[131, "Padre Hurtado"], [132, "Peñaflor"], [133, "Talagante"], [134, "Codegua"], [135, "Coínco"], 
+[136, "Coltauco"], [137, "Doñihue"], [138, "Graneros"], [139, "Las Cabras"], [140, "Machalí"], 
+
+[141, "Malloa"], [142, "Mostazal"], [143, "Olivar"], [144, "Peumo"], [145, "Pichidegua"], 
+[146, "Quinta de Tilcoco"], [147, "Rancagua"], [148, "Rengo"], [149, "Requínoa"], [150, "San Vicente de Tagua Tagua"], 
+[151, "La Estrella"], [152, "Litueche"], [153, "Marchihue"], [154, "Navidad"], [155, "Peredones"], 
+[156, "Pichilemu"], [157, "Chépica"], [158, "Chimbarongo"], [159, "Lolol"], [160, "Nancagua"], 
+
+[161, "Palmilla"], [162, "Peralillo"], [163, "Placilla"], [164, "Pumanque"], [165, "San Fernando"], 
+[166, "Santa Cruz"], [167, "Cauquenes"], [168, "Chanco"], [169, "Pelluhue"], [170, "Curicó"], 
+[171, "Hualañé"], [172, "Licantén"], [173, "Molina"], [174, "Rauco"], [175, "Romeral"], 
+[176, "Sagrada Familia"], [177, "Teno"], [178, "Vichuquén"], [179, "Colbún"], [180, "Linares"], 
+
+[181, "Longaví"], [182, "Parral"], [183, "Retiro"], [184, "San Javier"], [185, "Villa Alegre"], 
+[186, "Yerbas Buenas"], [187, "Constitución"], [188, "Curepto"], [189, "Empedrado"], [190, "Maule"], 
+[191, "Pelarco"], [192, "Pencahue"], [193, "Río Claro"], [194, "San Clemente"], [195, "San Rafael"], 
+[196, "Talca"], [197, "Arauco"], [198, "Cañete"], [199, "Contulmo"], [200, "Curanilahue"], 
+
+[201, "Lebu"], [202, "Los Álamos"], [203, "Tirúa"], [204, "Alto Biobío"], [205, "Antuco"], 
+[206, "Cabrero"], [207, "Laja"], [208, "Los Ángeles"], [209, "Mulchén"], [210, "Nacimiento"], 
+[211, "Negrete"], [212, "Quilaco"], [213, "Quilleco"], [214, "San Rosendo"], [215, "Santa Bárbara"], 
+[216, "Tucapel"], [217, "Yumbel"], [218, "Chiguayante"], [219, "Concepción"], [220, "Coronel"], 
+
+[221, "Florida (Bío Bío)"], [222, "Hualpén"], [223, "Hualqui"], [224, "Lota"], [225, "Penco"], 
+[226, "San Pedro de La Paz"], [227, "Santa Juana"], [228, "Talcahuano"], [229, "Tomé"], [230, "Bulnes"], 
+[231, "Chillán"], [232, "Chillán Viejo"], [233, "Cobquecura"], [234, "Coelemu"], [235, "Coihueco"], 
+[236, "El Carmen (Ñuble)"], [237, "Ninhue"], [238, "Ñiquen"], [239, "Pemuco"], [240, "Pinto"], 
+
+[241, "Portezuelo"], [242, "Quillón"], [243, "Quirihue"], [244, "Ránquil"], [245, "San Carlos"], 
+[246, "San Fabián"], [247, "San Ignacio"], [248, "San Nicolás"], [249, "Treguaco"], [250, "Yungay"], 
+[251, "Carahue"], [252, "Cholchol"], [253, "Cunco"], [254, "Curarrehue"], [255, "Freire"], 
+[256, "Galvarino"], [257, "Gorbea"], [258, "Lautaro"], [259, "Loncoche"], [260, "Melipeuco"], 
+
+[261, "Nueva Imperial"], [262, "Padre Las Casas"], [263, "Perquenco"], [264, "Pitrufquén"], [265, "Pucón"], 
+[266, "Saavedra"], [267, "Temuco"], [268, "Teodoro Schmidt"], [269, "Toltén"], [270, "Vilcún"], 
+[271, "Villarrica"], [272, "Angol"], [273, "Collipulli"], [274, "Curacautín"], [275, "Ercilla"], 
+[276, "Lonquimay"], [277, "Los Sauces"], [278, "Lumaco"], [279, "Purén"], [280, "Renaico"], 
+
+[281, "Traiguén"], [282, "Victoria"], [283, "Corral"], [284, "Lanco"], [285, "Los Lagos (Región de los Ríos)"], 
+[286, "Máfil"], [287, "Mariquina"], [288, "Paillaco"], [289, "Panguipulli"], [290, "Valdivia"], 
+[291, "Futrono"], [292, "La Unión"], [293, "Lago Ranco"], [294, "Río Bueno"], [295, "Ancud"], 
+[296, "Castro"], [297, "Chonchi"], [298, "Curaco de Vélez"], [299, "Dalcahue"], [300, "Puqueldón"], 
+
+[301, "Queilén"], [302, "Quemchi"], [303, "Quellón"], [304, "Quinchao"], [305, "Calbuco"], 
+[306, "Cochamó"], [307, "Fresia"], [308, "Frutillar"], [309, "Llanquihue"], [310, "Los Muermos"], 
+[311, "Maullín"], [312, "Puerto Montt"], [313, "Puerto Varas"], [314, "Osorno"], [315, "Puerto Octay"], 
+[316, "Purranque"], [317, "Puyehue"], [318, "Río Negro"], [319, "San Juan de la Costa"], [320, "San Pablo"], 
+
+[321, "Chaitén"], [322, "Futaleufú"], [323, "Hualaihué"], [324, "Palena"], [325, "Aysén"], 
+[326, "Cisnes"], [327, "Guaitecas"], [328, "Cochrane"], [329, "Ohiggins (Aysén)"], [330, "Tortel"], 
+[331, "Coyhaique"], [332, "Lago Verde"], [333, "Chile Chico"], [334, "Río Ibáñez"], [335, "Antártica"], 
+[336, "Cabo de Hornos"], [337, "Laguna Blanca"], [338, "Punta Arenas"], [339, "Río Verde"], [340, "San Gregorio"], 
+[341, "Porvenir"], [342, "Primavera"], [343, "Timaukel"], [344, "Natales"], [345, "Torres del Paine"], 
+[346, "Paredones"], [347, "Cabildo"],
+
+
+
+  [61, "CL_100"], [92, "CL_101"], [204, "CL_102"], [26, "CL_103"], [5, "CL_104"], 
+  [295, "CL_105"], [34, "CL_106"], [272, "CL_107"], [335, "CL_108"], [12, "CL_109"], 
+  [205, "CL_110"], [197, "CL_111"], [1, "CL_112"], [325, "CL_113"], [88, "CL_114"], 
+  [230, "CL_115"], [347, "CL_116"], [336, "CL_117"], [206, "CL_118"], [16, "CL_119"], 
+
+  [305, "CL_120"], [23, "CL_121"], [89, "CL_122"], [46, "CL_123"], [2, "CL_124"], 
+  [7, "CL_125"], [30, "CL_126"], [198, "CL_127"], [251, "CL_128"], [62, "CL_129"], 
+  [73, "CL_130"], [296, "CL_131"], [67, "CL_132"], [167, "CL_133"], [97, "CL_134"], 
+  [98, "CL_135"], [321, "CL_136"], [168, "CL_137"], [21, "CL_138"], [157, "CL_139"], 
+
+  [218, "CL_140"], [333, "CL_141"], [231, "CL_142"], [232, "CL_143"], [158, "CL_144"], 
+  [252, "CL_145"], [297, "CL_146"], [326, "CL_147"], [233, "CL_148"], [306, "CL_149"], 
+  [328, "CL_150"], [134, "CL_151"], [234, "CL_152"], [235, "CL_153"], [135, "CL_154"], 
+  [179, "CL_155"], [8, "CL_156"], [82, "CL_157"], [273, "CL_158"], [136, "CL_159"], 
+
+  [40, "CL_160"], [219, "CL_161"], [99, "CL_162"], [74, "CL_163"], [187, "CL_164"], 
+  [199, "CL_165"], [24, "CL_166"], [35, "CL_167"], [220, "CL_168"], [283, "CL_169"], 
+  [331, "CL_170"], [253, "CL_171"], [274, "CL_172"], [93, "CL_173"], [298, "CL_174"], 
+  [200, "CL_175"], [254, "CL_176"], [188, "CL_177"], [170, "CL_178"], [299, "CL_179"], 
+
+  [22, "CL_180"], [137, "CL_181"], [100, "CL_182"], [236, "CL_183"], [129, "CL_184"], 
+  [63, "CL_185"], [64, "CL_186"], [189, "CL_187"], [275, "CL_188"], [101, "CL_189"], 
+  [221, "CL_190"], [255, "CL_191"], [27, "CL_192"], [307, "CL_193"], [308, "CL_194"], 
+  [322, "CL_195"], [291, "CL_196"], [256, "CL_197"], [3, "CL_198"], [257, "CL_199"], 
+
+  [138, "CL_200"], [327, "CL_201"], [54, "CL_202"], [323, "CL_203"], [171, "CL_204"], 
+  [222, "CL_205"], [223, "CL_206"], [9, "CL_207"], [28, "CL_208"], [102, "CL_209"], 
+  [31, "CL_210"], [103, "CL_211"], [6, "CL_212"], [130, "CL_213"], [45, "CL_214"], 
+  [75, "CL_215"], [55, "CL_216"], [104, "CL_217"], [56, "CL_218"], [151, "CL_219"], 
+
+  [106, "CL_220"], [105, "CL_221"], [36, "CL_222"], [50, "CL_223"], [107, "CL_224"], 
+  [108, "CL_225"], [37, "CL_226"], [292, "CL_227"], [293, "CL_228"], [332, "CL_229"], 
+  [337, "CL_230"], [207, "CL_231"], [83, "CL_232"], [284, "CL_233"], [139, "CL_234"], 
+  [109, "CL_235"], [258, "CL_236"], [201, "CL_237"], [172, "CL_238"], [57, "CL_239"], 
+
+  [180, "CL_240"], [152, "CL_241"], [68, "CL_243"], [309, "CL_242"], [110, "CL_244"], 
+  [111, "CL_245"], [112, "CL_246"], [159, "CL_247"], [259, "CL_248"], [181, "CL_249"], 
+  [276, "CL_250"], [202, "CL_251"], [47, "CL_252"], [208, "CL_253"], [285, "CL_254"], 
+  [310, "CL_255"], [277, "CL_256"], [32, "CL_257"], [224, "CL_258"], [278, "CL_259"], 
+
+  [140, "CL_260"], [113, "CL_261"], [286, "CL_262"], [114, "CL_263"], [141, "CL_264"], 
+  [153, "CL_265"], [19, "CL_266"], [94, "CL_267"], [287, "CL_268"], [190, "CL_269"], 
+  [311, "CL_270"], [13, "CL_271"], [260, "CL_272"], [95, "CL_273"], [173, "CL_274"], 
+  [41, "CL_275"], [142, "CL_276"], [209, "CL_277"], [210, "CL_278"], [160, "CL_279"], 
+
+  [344, "CL_280"], [154, "CL_281"], [211, "CL_282"], [237, "CL_283"], [58, "CL_284"], 
+  [261, "CL_285"], [238, "CL_286"], [115, "CL_287"], [329, "CL_288"], [143, "CL_289"], 
+  [17, "CL_290"], [59, "CL_291"], [314, "CL_292"], [42, "CL_293"], [131, "CL_294"], 
+  [262, "CL_295"], [38, "CL_296"], [288, "CL_297"], [90, "CL_298"], [324, "CL_299"], 
+
+  [161, "CL_300"], [289, "CL_301"], [69, "CL_302"], [51, "CL_303"], [346, "CL_304"], 
+  [182, "CL_305"], [116, "CL_306"], [191, "CL_307"], [169, "CL_308"], [239, "CL_309"], 
+  [192, "CL_310"], [225, "CL_311"], [132, "CL_312"], [117, "CL_313"], [162, "CL_314"], 
+  [263, "CL_315"], [52, "CL_316"], [144, "CL_317"], [10, "CL_318"], [145, "CL_319"], 
+
+  [156, "CL_320"], [240, "CL_321"], [85, "CL_322"], [264, "CL_323"], [163, "CL_324"], 
+  [241, "CL_325"], [341, "CL_326"], [11, "CL_327"], [342, "CL_328"], [118, "CL_329"], 
+  [76, "CL_330"], [265, "CL_331"], [119, "CL_332"], [86, "CL_333"], [312, "CL_334"], 
+  [315, "CL_335"], [313, "CL_336"], [164, "CL_337"], [43, "CL_338"], [338, "CL_339"], 
+
+  [300, "CL_340"], [279, "CL_341"], [316, "CL_342"], [70, "CL_343"], [4, "CL_344"], 
+  [317, "CL_345"], [301, "CL_346"], [303, "CL_347"], [302, "CL_348"], [212, "CL_349"], 
+  [120, "CL_350"], [213, "CL_351"], [242, "CL_352"], [60, "CL_353"], [77, "CL_354"], 
+  [304, "CL_355"], [146, "CL_356"], [121, "CL_357"], [78, "CL_358"], [243, "CL_359"], 
+
+  [147, "CL_360"], [244, "CL_361"], [174, "CL_362"], [122, "CL_363"], [280, "CL_364"], 
+  [123, "CL_365"], [148, "CL_366"], [149, "CL_367"], [183, "CL_368"], [48, "CL_369"], 
+  [294, "CL_370"], [193, "CL_371"], [44, "CL_372"], [334, "CL_373"], [318, "CL_374"], 
+  [339, "CL_375"], [175, "CL_376"], [266, "CL_377"], [176, "CL_378"], [33, "CL_379"], 
+
+  [65, "CL_380"], [91, "CL_381"], [245, "CL_382"], [194, "CL_383"], [49, "CL_384"], 
+  [246, "CL_385"], [71, "CL_386"], [165, "CL_387"], [340, "CL_388"], [247, "CL_389"], 
+  [184, "CL_390"], [125, "CL_391"], [87, "CL_392"], [319, "CL_393"], [124, "CL_394"], 
+  [248, "CL_395"], [320, "CL_396"], [96, "CL_397"], [18, "CL_398"], [226, "CL_399"], 
+
+  [195, "CL_400"], [126, "CL_401"], [214, "CL_402"], [150, "CL_403"], [215, "CL_404"], 
+  [166, "CL_405"], [227, "CL_406"], [72, "CL_407"], [127, "CL_408"], [66, "CL_409"], 
+  [14, "CL_410"], [133, "CL_411"], [196, "CL_412"], [228, "CL_413"], [15, "CL_414"], 
+  [267, "CL_415"], [177, "CL_416"], [268, "CL_417"], [25, "CL_418"], [84, "CL_419"], 
+
+  [343, "CL_420"], [203, "CL_421"], [20, "CL_422"], [269, "CL_423"], [229, "CL_424"], 
+  [345, "CL_425"], [330, "CL_426"], [281, "CL_427"], [249, "CL_428"], [216, "CL_429"], 
+  [290, "CL_430"], [29, "CL_431"], [79, "CL_432"], [178, "CL_433"], [282, "CL_434"], 
+  [39, "CL_435"], [270, "CL_436"], [185, "CL_437"], [80, "CL_438"], [271, "CL_439"], 
+
+  [81, "CL_440"], [128, "CL_441"], [186, "CL_442"], [217, "CL_443"], [250, "CL_444"], 
+  [53, "CL_445"]
+
+]

@@ -1,0 +1,8 @@
+	.sendu-button-disabled {background:#f0f0f0!important;color:#999!important;border-color:#ddd!important;cursor:not-allowed!important;box-shadow:none!important;}
+	.sendu-button-disabled:hover {background:#f0f0f0!important;color:#999!important;border-color:#ddd!important;}
+	.sendu-button-success {background:#0073aa!important;border-color:#0073aa!important;color:#fff!important;}
+	.sendu-button-success:hover {background:#005a87!important;border-color:#005a87!important;color:#fff!important;}
+	.sendu-button-warning {background:#ff8c00!important;border-color:#ff8c00!important;color:#fff!important;}
+	.sendu-button-warning:hover {background:#e67c00!important;border-color:#e67c00!important;color:#fff!important;}
+	.sendu-button-loading {background:#ccc!important;border-color:#ccc!important;color:#fff!important;cursor:wait!important;}
+	td.sendu_order_id, td.sendu_comments {vertical-align:middle;}
